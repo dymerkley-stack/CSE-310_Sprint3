@@ -2,15 +2,15 @@
 #include <iostream>
 
 Category::Category(std::string name) {
-    this->name = name;
+    this->_name = name;
 }
 
-void Category::addExpense(float expense) {
-    expenses.push_back(expense);
+void Category::addExpense(Expense expense) {
+    _expenses.push_back(expense);
 }
 
 void Category::printExpenses() {
-    for (float expense : expenses) {
-        std::cout << expense << '\n';
+    for (Expense expense : _expenses) {
+        std::cout << expense._name + ": " << expense._cost << '\n';
     }
 }

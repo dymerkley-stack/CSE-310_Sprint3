@@ -1,14 +1,15 @@
 #pragma once
+#include "expense.h"
 #include <string>
 #include <vector>
 
 class Category {
 public:
-    std::string name;
-    std::vector<float> expenses;
+    std::string _name;
+    std::vector<Expense> _expenses;
 
     Category(std::string name);
 
-    void addExpense(float expense);
+    void addExpense(Expense expense);
     void printExpenses();
 };
